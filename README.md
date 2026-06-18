@@ -1,2 +1,0 @@
-# smmpanel
-Smm panel 
